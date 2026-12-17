@@ -1,0 +1,10 @@
+
+{
+  "name": "itransition-task-3",
+  "version": "1.0.0",
+  "description": "Itransition Task 3 - LCM Web Method",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
